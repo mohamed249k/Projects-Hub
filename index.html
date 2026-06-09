@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+  <title>منصة المشاريع  محمد كرم</title>
+  <!-- قاعدة أنيقة وهادئة - خطوط عصرية -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- ربط ملف الأنماط -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- خلفية شبكية هادئة جداً -->
+  <div class="bg-grid"></div>
+
+  <!-- رأس الصفحة - تنقل بسيط -->
+  <header class="main-header">
+    <div class="container nav-container">
+      <div class="logo-section">
+        <span class="logo-icon" aria-hidden="true">📂</span>
+        <span class="logo-text">منصة المشاريع  </span>
+      </div>
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#home" class="nav-item active">الرئيسية</a>
+        <a href="#projects" class="nav-item">المشاريع</a>
+        <a href="#categories" class="nav-item">التصنيفات</a>
+        <a href="#featured" class="nav-item">المميزة</a>
+      </nav>
+      <button class="mobile-menu-btn" aria-label="القائمة" id="mobileMenuBtn">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- القسم الرئيسي - تعريف بالمنصة وليس بشخص -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-eyebrow">مكتبة رقمية تفاعلية</span>
+          <h1 class="hero-title">منصة عرض وتجميع لمشاريع محمد كرم</h1>
+          <p class="hero-desc">تصفح أكثر من ٢٠ مشروعاً تقنياً مبتكراً، مصنفة بعناية عبر ٧ مجالات مختلفة. اكتشف، جرّب، واستلهم.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">استكشف المشاريع</a>
+            <a href="#categories" class="btn-secondary">تصفح التصنيفات</a>
+          </div>
+          <div class="quick-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-count="22">0</span>
+              <span class="stat-label">مشروع</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="7">0</span>
+              <span class="stat-label">تصنيف</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="500">0</span>
+              <span class="stat-label">ساعة تطوير</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="abstract-shape"></div>
+          <div class="abstract-shape secondary"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم المشاريع مع البحث والتصفية -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">جميع المشاريع</h2>
+          <p class="section-sub">ابحث أو صفّي حسب التصنيف للوصول السريع</p>
+        </div>
+
+        <div class="filters-bar">
+          <div class="search-wrapper">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input type="text" id="projectSearch" class="search-input" placeholder="ابحث عن مشروع...">
+          </div>
+          <div class="filter-tags" id="categoryFilters">
+            <button class="filter-tag active" data-category="all">الكل</button>
+            <button class="filter-tag" data-category="الأمن السيبراني والتوعية الأمنية">الأمن السيبراني</button>
+            <button class="filter-tag" data-category="الذكاء الاصطناعي والأدوات الذكية">الذكاء الاصطناعي</button>
+            <button class="filter-tag" data-category="الأنظمة والمحاكاة المتقدمة">المحاكاة</button>
+            <button class="filter-tag" data-category="المشاريع الإسلامية والتعليمية">إسلامية</button>
+            <button class="filter-tag" data-category="الأدوات والإنتاجية">أدوات</button>
+            <button class="filter-tag" data-category="مواقع الأعمال والخدمات">أعمال</button>
+            <button class="filter-tag" data-category="منصات ومشاريع متنوعة">منصات</button>
+          </div>
+        </div>
+
+        <!-- حاوية البطاقات سيتم توليدها عبر JS -->
+        <div class="projects-grid" id="projectsGrid"></div>
+        <div class="empty-state" id="emptyState" style="display: none;">
+          <span>🔎</span>
+          <p>لا توجد مشاريع تطابق بحثك</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم التصنيفات -->
+    <section id="categories" class="categories-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">تصنيفات المشاريع</h2>
+          <p class="section-sub">7 مجالات تقنية متنوعة</p>
+        </div>
+        <div class="categories-grid" id="categoriesGrid"></div>
+      </div>
+    </section>
+
+    <!-- قسم المشاريع المميزة -->
+    <section id="featured" class="featured-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">مشاريع مميزة</h2>
+          <p class="section-sub">مجموعة مختارة بعناية</p>
+        </div>
+        <div class="featured-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container">
+      <p>منصة عرض المشاريع · جميع الحقوق محفوظة لمحمد كرم © 2026</p>
+    </div>
+  </footer>
+
+  <!-- ربط السكربت -->
+  <script src="script.js"></script>
+</body>
+</html>
