@@ -1,0 +1,48 @@
+PROJECTS HUB 2027  /  V3
+Mohamed Karam • Arabic RTL • Implementation brief for Antigravity
+
+Work directly in the existing local Projects Hub V2 workspace. Open Art-Direction.jpg, Motion-Reference.mp4 and Hero-Demo.html beside this brief before coding. Use the still for composition, the video for motion and the demo for the interaction. Implement, build, inspect, fix and retest in the same run. Keep all edits local. Save a restorable V2 snapshot outside the public output first. Preserve unrelated edits. Do not publish, push or modify any linked project.
+
+01  /  What the owner wants to keep
+
+In the V2 recording the owner specifically praised the slim category strip at 00:08. Keep its layout, order, counts, spacing, moving underline, search, sorting and grid/list behavior. Preserve the comfortable Arabic type, balanced grid, compact list, details dialog and the working GitHub and personal portfolio links. The new scope is a dark default theme, a more striking home screen with purposeful 3D movement, and better project artwork. The previous warm white canvas, tiny login screen and diagram for Full Attack Chain Simulator were rejected. Keep the successful V2 information architecture. Leave the old blueprint grid, blue engineering panels, boxed category tiles and repeated dashboard controls behind.
+
+02  /  Compose the first screen
+
+Use near-black charcoal #0C0D10, elevated surfaces #15171B, warm ivory #F6F5F3, muted text #BCC0C9 and champagne #E8C68A. Reserve champagne for the MK mark, second title line, selection, focus and small details. Let the artwork supply rich color. Extend the palette to dropdowns, hover, empty states, dialogs, mobile menu and native controls. Set color-scheme early to prevent a white flash. Keep V2's local Alexandria and Plus Jakarta Sans. Maintain normal-text contrast of at least 4.5:1. Check Arabic dots, marks and descenders at every breakpoint.
+
+Use a quiet header, generous gutters and one visual focal point. On desktop put the Arabic copy on the right at about 40% and the featured work on the left at about 57%. Use the following copy.
+
+Eyebrow    مكتبة المشاريع
+H1 line 1    أفكار تحوّلت
+H1 line 2    إلى مشاريع.
+Primary anchor    تصفّح المشاريع
+Count beside it    25 مشروعًا في 7 مجالات    (derive both values from the catalog)
+
+Keep one H1, a single ivory CTA and no redundant paragraph. The CTA scrolls to the usable library with the header cleared. At 1366×768 and 1896×864 the search and categories must fit in the first viewport. Reduce excess hero padding first. On phones stack concise copy, artwork and controls, with swipeable categories and a readable search field. Preserve vertical scrolling and pinch zoom.
+
+03  /  Build the featured interaction
+
+Adapt the supplied mk-feature.js as the single controller. Remove the previous floating-window listeners. Hero-Demo.html is an isolated example. Use the real catalog IDs, titles and exact URLs, including case and trailing slashes. Never construct URLs from slugs in production. Set the element's items property to three records with title, url, image and color, in this order.
+
+1   Full Attack Chain Simulator    covers/full-attack-chain-simulator.png    #F03125
+2   Digital Footprint Leak Simulator    covers/digital-footprint-leak-simulator.png    #365FFF
+3   Hospital AI System    covers/hospital-ai-system.png    #0EEAB2
+
+Start with the red glass chain centered and visibly exposed side covers. Fan out in about 960 ms. Reveal each Arabic line softly with a 90 ms offset, keeping connected letters intact. A rear cover, arrow or horizontal swipe brings the chosen project forward along a 3D arc in about 720 ms. The front artwork and caption open that same project directly. Keep the caption and destination synchronized through fast reversals. Use subtle pointer tilt only on precise pointers. The movie simulates clicks. Do not autoplay or loop. Stop animation work at rest. Reduced motion gets immediate switching with no entrance, tilt or scroll effects. Ensure keyboard navigation, useful Arabic labels, 44px controls and visible focus. Keep a static linked first cover until enhancement succeeds.
+
+04  /  Give the library stronger images
+
+Replace the pale five-box diagram visible at 00:17 everywhere, including grid, list, details and social previews that reuse it. Show the luminous red link large enough to recognize at thumbnail size. Use the other two new images in their matching cards. All three are concept art. Mark them accurately as «غلاف فني» in details and metadata. Retain genuine interface screenshots as an additional view where available. Never present invented interfaces as screenshots.
+
+Inspect every other cover together. Rework pale mats, unreadable miniatures, generic login pages and uneven crops. Use larger, carefully framed real UI on subdued dark surrounds with restrained project-specific color. Preserve the original UI and readable text. Avoid nested browser mockups, generic symbols and badges over focal points. Keep project title, category, concise Arabic benefit and the existing separate «فتح المشروع» anchor and «التفاصيل» button. Use a small image push-in on hover without shifting the surrounding layout. Keep both actions visible on touch.
+
+05  /  Production and verification
+
+Use data/projects.json, scripts/build.mjs and the existing sources so a fresh build reproduces V3. Preserve all current records and URLs, the 25-project / 7-category baseline, normalized Arabic search, old anchors, deep links, history and focus restoration. Do not add TADABBUR or redirect sadka-garya during this visual pass. Keep the footer exactly «© 2027 محمد كرم. جميع الحقوق محفوظة.» with correct bidi isolation.
+
+Generate responsive local WebP derivatives from the PNG masters. Reserve image dimensions. Prioritize the front image. Keep the reference folder, master files and video out of the published build. Retain pre-rendered links, embedded data and the classic local IIFE bundle. Avoid runtime modules, fetch, CDN dependencies and root-relative assets. Verify a direct Windows file:/// open and HTTP under /Projects-Hub/.
+
+Test actual pointer coordinates on both exposed side covers, the front link, arrows, Ma3arf details and the category bar. Check shadowRoot.elementFromPoint where applicable. Resolve any overlap or negative-depth hit failures. Test touch scrolling, quick reversals, keyboard, Escape, Back/Forward, copy link, reduced motion, grid/list, 200% zoom and 360, 390, 768, 1366 and 1896 widths. Confirm «سيره ذاتيه», «سيرة ذاتية» and «resume» find AI Resume Analyzer. Compare exact URL sets before and after. Verify no broken images or console errors.
+
+Review the rendered screenshots against the supplied still and watch at least one complete interaction before finishing. Fix visual mismatches even when automated checks pass. Return a short Arabic summary with before/after desktop and mobile images, all covers together, a real interaction recording if available, build and launch instructions, and honest test limitations. Keep reference media distinct from actual implementation evidence.
